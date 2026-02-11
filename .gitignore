@@ -1,0 +1,104 @@
+# .gitignore for Visual Studio / .NET / Rider / VSCode projects
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# MonoDevelop
+*.userprefs
+
+# Build results
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+
+# Visual Studio temporary files, build results, and caches
+.vs/
+
+# Rider & JetBrains IDEs
+.idea/
+*.sln.iml
+riderModule.iml
+
+# ReSharper
+_ReSharper.Caches/
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+# Uncomment if using the global-packages folder
+# ~/.nuget/packages/
+
+# Dotnet publish output
+publish/
+artifacts/
+*.publishsettings
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Logs, databases and test results
+*.log
+logs/
+TestResults/
+*.trx
+
+# Coverage results
+*.coverage
+*.coveragexml
+coverage/
+
+# Entity Framework
+*.dbmdl
+*.mdf
+*.ldf
+*.ndf
+*.sqlite
+*.db
+
+# User secrets (Secret Manager)
+secrets.json
+secrets.*.json
+appsettings.Development.json
+
+# VS Code
+.vscode/
+
+# Node/npm
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Package managers
+.pnpm-debug.log
+
+# Visual Studio installer
+*.vsix
+
+# NCrunch
+*.ncrunch*
+
+# Local history
+.localhistory/
+
+# Misc
+*.log
+*.tmp
+*.temp
+
+# Keep the existing explicit ignores (if any had been present)
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
